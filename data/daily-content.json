@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T05:52:22.915Z",
+  "updatedAt": "2026-12-11T05:49:28.189Z",
   "packs": [
     {
       "date": "2026-11-25",
@@ -4982,6 +4982,320 @@
         "title": "Learning beyond the screen",
         "level": "B1–B2",
         "text": "Public spaces are often judged by how they look, although their real value depends on how people use them every day. It is important to distinguish between an assumption and evidence. An assumption may be a useful starting point, but it should not replace observation. For this reason, teams should examine the context before choosing a solution. A method that works for one audience may create difficulties for another. In the end, quality is not simply a matter of appearance; it is the result of thoughtful choices and continuous evaluation.",
+        "questions": [
+          {
+            "q": "What is the main idea of the passage?",
+            "choices": [
+              "A thoughtful process matters more than a single quick idea.",
+              "The most complex solution is always the best.",
+              "Research should happen only after a project is finished."
+            ],
+            "answer": 0,
+            "why": "The passage focuses on context, evidence, testing and thoughtful decisions."
+          },
+          {
+            "q": "Why are small tests useful?",
+            "choices": [
+              "They remove the need for research.",
+              "They can reveal problems and real user needs.",
+              "They guarantee that the first idea will succeed."
+            ],
+            "answer": 1,
+            "why": "The text explains that testing reveals issues that may be hard to notice otherwise."
+          },
+          {
+            "q": "What does the writer suggest about assumptions?",
+            "choices": [
+              "They should replace observation.",
+              "They are always incorrect.",
+              "They can be a starting point, but should be checked against evidence."
+            ],
+            "answer": 2,
+            "why": "The passage explicitly distinguishes assumptions from evidence."
+          },
+          {
+            "q": "Which statement best matches the conclusion?",
+            "choices": [
+              "Progress depends on using information meaningfully.",
+              "Progress means collecting as much material as possible.",
+              "Appearance is the only measure of quality."
+            ],
+            "answer": 0,
+            "why": "The final sentence emphasises meaningful application rather than collecting."
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "vocabulary": [
+        {
+          "id": "v0",
+          "word": "to convert",
+          "meaning": "to change something into a different form or use",
+          "sentence": "The team converted the research findings into a visual guide.",
+          "collocation": "convert something into / convert a file",
+          "choices": [
+            "to dominate",
+            "to engage",
+            "to convert",
+            "to display"
+          ],
+          "answer": 2,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v1",
+          "word": "to distribute",
+          "meaning": "to give or deliver something to a number of people or places",
+          "sentence": "The organisation distributed the guide to local schools.",
+          "collocation": "distribute materials / copies / information",
+          "choices": [
+            "to detect",
+            "to dominate",
+            "to distribute",
+            "crucial"
+          ],
+          "answer": 2,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v2",
+          "word": "to implement",
+          "meaning": "to put a plan, decision or system into action",
+          "sentence": "The school implemented a new feedback system.",
+          "collocation": "implement a strategy / policy / change",
+          "choices": [
+            "to implement",
+            "to consume",
+            "to convert",
+            "to decline"
+          ],
+          "answer": 0,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v3",
+          "word": "to represent",
+          "meaning": "to show, describe or act on behalf of someone or something",
+          "sentence": "The symbol represents the connection between the two communities.",
+          "collocation": "represent an idea / group / value",
+          "choices": [
+            "to proceed",
+            "to represent",
+            "to distribute",
+            "to influence"
+          ],
+          "answer": 1,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v4",
+          "word": "to consent",
+          "meaning": "to give permission or agree to something",
+          "sentence": "Participants must consent before their photographs are used.",
+          "collocation": "consent to something / give consent",
+          "choices": [
+            "to accommodate",
+            "to eliminate",
+            "to engage",
+            "to consent"
+          ],
+          "answer": 3,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v5",
+          "word": "to detect",
+          "meaning": "to notice or discover something that is difficult to see",
+          "sentence": "The user test helped detect a confusing step in the process.",
+          "collocation": "detect a problem / change / pattern",
+          "choices": [
+            "to dominate",
+            "to detect",
+            "to recover",
+            "to engage"
+          ],
+          "answer": 1,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v6",
+          "word": "to exceed",
+          "meaning": "to be greater or more than a limit or expectation",
+          "sentence": "The final cost should not exceed the agreed budget.",
+          "collocation": "exceed expectations / a limit / a budget",
+          "choices": [
+            "to exceed",
+            "compelling",
+            "to proceed",
+            "to represent"
+          ],
+          "answer": 0,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v7",
+          "word": "to recover",
+          "meaning": "to return to a normal or better condition after difficulty",
+          "sentence": "It took the project a week to recover from the technical problem.",
+          "collocation": "recover from a setback / illness / loss",
+          "choices": [
+            "to recover",
+            "to coordinate",
+            "to exclude",
+            "to implement"
+          ],
+          "answer": 0,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v8",
+          "word": "to comprise",
+          "meaning": "to consist of particular parts or members",
+          "sentence": "The course comprises six modules and a final project.",
+          "collocation": "comprise a whole / several parts",
+          "choices": [
+            "to monitor",
+            "to regulate",
+            "to comprise",
+            "to prioritise"
+          ],
+          "answer": 2,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v9",
+          "word": "to decline",
+          "meaning": "to become smaller, weaker or less; to politely refuse",
+          "sentence": "The number of printed copies declined after the campaign moved online.",
+          "collocation": "decline steadily / decline an invitation",
+          "choices": [
+            "to detect",
+            "to influence",
+            "to decline",
+            "to accommodate"
+          ],
+          "answer": 2,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g0",
+          "q": "She asked me where I _____ the reference image.",
+          "choices": [
+            "had found",
+            "did I find",
+            "have I found"
+          ],
+          "answer": 0,
+          "why": "Reported questions use statement word order; the past perfect can show an earlier action."
+        },
+        {
+          "id": "g1",
+          "q": "You _____ have printed all those copies; the meeting was cancelled.",
+          "choices": [
+            "mustn't",
+            "couldn't",
+            "needn't"
+          ],
+          "answer": 2,
+          "why": "Needn't have + past participle means the action happened but was unnecessary."
+        },
+        {
+          "id": "g2",
+          "q": "I am not used to _____ in front of a large audience.",
+          "choices": [
+            "spoke",
+            "speaking",
+            "speak"
+          ],
+          "answer": 1,
+          "why": "Be used to is followed by a noun or gerund because to is a preposition here."
+        },
+        {
+          "id": "g3",
+          "q": "The lights are off and the door is locked. They _____ left already.",
+          "choices": [
+            "must have",
+            "should",
+            "would"
+          ],
+          "answer": 0,
+          "why": "Must have + past participle expresses a strong deduction about the past."
+        },
+        {
+          "id": "g4",
+          "q": "By the time the meeting started, Maya _____ the report.",
+          "choices": [
+            "has finished",
+            "was finish",
+            "had finished"
+          ],
+          "answer": 2,
+          "why": "Use the past perfect for an action completed before another past event."
+        },
+        {
+          "id": "g5",
+          "q": "The tutor recommended _____ the paragraph aloud.",
+          "choices": [
+            "to read",
+            "reading",
+            "read"
+          ],
+          "answer": 1,
+          "why": "Recommend is commonly followed by a gerund when no object is used."
+        },
+        {
+          "id": "g6",
+          "q": "The new website _____ at the moment.",
+          "choices": [
+            "is testing",
+            "has tested",
+            "is being tested"
+          ],
+          "answer": 2,
+          "why": "Present continuous passive: am/is/are being + past participle."
+        },
+        {
+          "id": "g7",
+          "q": "If they had tested the prototype, they _____ the problem earlier.",
+          "choices": [
+            "noticed",
+            "would notice",
+            "would have noticed"
+          ],
+          "answer": 2,
+          "why": "The third conditional uses if + past perfect and would have + past participle."
+        },
+        {
+          "id": "g8",
+          "q": "Not only _____ the brief, but she also presented a new concept.",
+          "choices": [
+            "she understood",
+            "she did understand",
+            "did she understand"
+          ],
+          "answer": 2,
+          "why": "When not only begins the clause, use subject–auxiliary inversion."
+        },
+        {
+          "id": "g9",
+          "q": "The instructions were _____ complicated for a beginner to follow.",
+          "choices": [
+            "too",
+            "enough",
+            "such"
+          ],
+          "answer": 0,
+          "why": "Too + adjective + to-infinitive expresses more than is manageable."
+        }
+      ],
+      "reading": {
+        "title": "Small changes, lasting effects",
+        "level": "B1–B2",
+        "text": "Creative constraints can feel restrictive at first. Yet a clear limit may help a team focus on the choices that matter most. A practical solution does not have to be the most complicated one. It needs to solve the right problem and remain understandable to the people who use it. Small tests can reveal problems that are difficult to notice from inside the project. They also give people a chance to explain what they actually need. The strongest approach is therefore flexible: it keeps a clear purpose while remaining open to new evidence.",
         "questions": [
           {
             "q": "What is the main idea of the passage?",
