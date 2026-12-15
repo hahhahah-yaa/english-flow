@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T05:58:01.881Z",
+  "updatedAt": "2026-12-15T05:52:30.452Z",
   "packs": [
     {
       "date": "2026-11-25",
@@ -6238,6 +6238,320 @@
         "title": "The value of a clear process",
         "level": "B1–B2",
         "text": "Digital tools make information easy to collect, but having access to information does not automatically lead to understanding. The process takes time, and the first result is not always successful. However, careful revision often produces a clearer and more useful outcome. A practical solution does not have to be the most complicated one. It needs to solve the right problem and remain understandable to the people who use it. The strongest approach is therefore flexible: it keeps a clear purpose while remaining open to new evidence.",
+        "questions": [
+          {
+            "q": "What is the main idea of the passage?",
+            "choices": [
+              "A thoughtful process matters more than a single quick idea.",
+              "The most complex solution is always the best.",
+              "Research should happen only after a project is finished."
+            ],
+            "answer": 0,
+            "why": "The passage focuses on context, evidence, testing and thoughtful decisions."
+          },
+          {
+            "q": "Why are small tests useful?",
+            "choices": [
+              "They remove the need for research.",
+              "They can reveal problems and real user needs.",
+              "They guarantee that the first idea will succeed."
+            ],
+            "answer": 1,
+            "why": "The text explains that testing reveals issues that may be hard to notice otherwise."
+          },
+          {
+            "q": "What does the writer suggest about assumptions?",
+            "choices": [
+              "They should replace observation.",
+              "They are always incorrect.",
+              "They can be a starting point, but should be checked against evidence."
+            ],
+            "answer": 2,
+            "why": "The passage explicitly distinguishes assumptions from evidence."
+          },
+          {
+            "q": "Which statement best matches the conclusion?",
+            "choices": [
+              "Progress depends on using information meaningfully.",
+              "Progress means collecting as much material as possible.",
+              "Appearance is the only measure of quality."
+            ],
+            "answer": 0,
+            "why": "The final sentence emphasises meaningful application rather than collecting."
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "vocabulary": [
+        {
+          "id": "v0",
+          "word": "to demonstrate",
+          "meaning": "to show clearly how something works or that something is true",
+          "sentence": "The prototype demonstrates how the new interface works.",
+          "collocation": "demonstrate a skill / process / result",
+          "choices": [
+            "to coordinate",
+            "to engage",
+            "to eliminate",
+            "to demonstrate"
+          ],
+          "answer": 3,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v1",
+          "word": "to engage",
+          "meaning": "to attract and hold someone's attention or involve them in an activity",
+          "sentence": "The interactive installation engages visitors through movement.",
+          "collocation": "engage an audience / users / participants",
+          "choices": [
+            "to decline",
+            "to engage",
+            "to recover",
+            "to enable"
+          ],
+          "answer": 1,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v2",
+          "word": "to proceed",
+          "meaning": "to continue or move forward, especially after a decision",
+          "sentence": "After reviewing the feedback, the team proceeded with the redesign.",
+          "collocation": "proceed with / proceed to do something",
+          "choices": [
+            "to comprise",
+            "compelling",
+            "to proceed",
+            "to represent"
+          ],
+          "answer": 2,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v3",
+          "word": "compelling",
+          "meaning": "very interesting or convincing, so that it attracts attention",
+          "sentence": "The campaign tells a compelling story about everyday waste.",
+          "collocation": "compelling story / argument / reason",
+          "choices": [
+            "crucial",
+            "to eliminate",
+            "to exclude",
+            "compelling"
+          ],
+          "answer": 3,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v4",
+          "word": "crucial",
+          "meaning": "extremely important because it affects the result",
+          "sentence": "Clear communication is crucial during a group project.",
+          "collocation": "crucial role / factor / decision",
+          "choices": [
+            "to prioritise",
+            "crucial",
+            "to regulate",
+            "to monitor"
+          ],
+          "answer": 1,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v5",
+          "word": "to eliminate",
+          "meaning": "to remove or completely get rid of something",
+          "sentence": "We removed repeated steps to eliminate unnecessary effort.",
+          "collocation": "eliminate a risk / error / step",
+          "choices": [
+            "to influence",
+            "to accommodate",
+            "to proceed",
+            "to eliminate"
+          ],
+          "answer": 3,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v6",
+          "word": "to monitor",
+          "meaning": "to watch or check something over a period of time",
+          "sentence": "The team monitored how users moved through the website.",
+          "collocation": "monitor progress / performance / activity",
+          "choices": [
+            "to implement",
+            "to monitor",
+            "to conduct",
+            "to engage"
+          ],
+          "answer": 1,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v7",
+          "word": "adjacent",
+          "meaning": "next to or very close to something",
+          "sentence": "The studio is adjacent to the university library.",
+          "collocation": "adjacent to / adjacent building",
+          "choices": [
+            "to coordinate",
+            "to monitor",
+            "to comprise",
+            "adjacent"
+          ],
+          "answer": 3,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v8",
+          "word": "to convert",
+          "meaning": "to change something into a different form or use",
+          "sentence": "The team converted the research findings into a visual guide.",
+          "collocation": "convert something into / convert a file",
+          "choices": [
+            "to convert",
+            "to regulate",
+            "to enable",
+            "to exclude"
+          ],
+          "answer": 0,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v9",
+          "word": "to distribute",
+          "meaning": "to give or deliver something to a number of people or places",
+          "sentence": "The organisation distributed the guide to local schools.",
+          "collocation": "distribute materials / copies / information",
+          "choices": [
+            "to distribute",
+            "to prioritise",
+            "to enable",
+            "to comprise"
+          ],
+          "answer": 0,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g0",
+          "q": "Not only _____ the brief, but she also presented a new concept.",
+          "choices": [
+            "she understood",
+            "she did understand",
+            "did she understand"
+          ],
+          "answer": 2,
+          "why": "When not only begins the clause, use subject–auxiliary inversion."
+        },
+        {
+          "id": "g1",
+          "q": "The instructions were _____ complicated for a beginner to follow.",
+          "choices": [
+            "such",
+            "enough",
+            "too"
+          ],
+          "answer": 2,
+          "why": "Too + adjective + to-infinitive expresses more than is manageable."
+        },
+        {
+          "id": "g2",
+          "q": "You will not improve _____ you practise regularly.",
+          "choices": [
+            "although",
+            "unless",
+            "despite"
+          ],
+          "answer": 1,
+          "why": "Unless means if not and introduces a condition."
+        },
+        {
+          "id": "g3",
+          "q": "If I _____ more time, I would take an advanced writing course.",
+          "choices": [
+            "had",
+            "have",
+            "would have"
+          ],
+          "answer": 0,
+          "why": "The second conditional uses if + past simple, followed by would + base verb."
+        },
+        {
+          "id": "g4",
+          "q": "I wish I _____ more carefully before sending that email.",
+          "choices": [
+            "checked",
+            "would check",
+            "had checked"
+          ],
+          "answer": 2,
+          "why": "Wish + past perfect expresses regret about a past action."
+        },
+        {
+          "id": "g5",
+          "q": "Despite _____ several problems, the team met the deadline.",
+          "choices": [
+            "to face",
+            "facing",
+            "face"
+          ],
+          "answer": 1,
+          "why": "Despite is followed by a noun or gerund, not a finite clause."
+        },
+        {
+          "id": "g6",
+          "q": "This is the illustrator _____ work inspired the campaign.",
+          "choices": [
+            "who",
+            "whose",
+            "which"
+          ],
+          "answer": 1,
+          "why": "Whose expresses possession in a relative clause."
+        },
+        {
+          "id": "g7",
+          "q": "The more carefully you edit, _____ your writing becomes.",
+          "choices": [
+            "clearer",
+            "the clearer",
+            "the clearest"
+          ],
+          "answer": 1,
+          "why": "Use the + comparative in both parts of the correlative comparative structure."
+        },
+        {
+          "id": "g8",
+          "q": "The designer, _____ portfolio we reviewed, has joined the studio.",
+          "choices": [
+            "which",
+            "who",
+            "whose"
+          ],
+          "answer": 2,
+          "why": "Whose links the person to something they possess or are associated with."
+        },
+        {
+          "id": "g9",
+          "q": "It was _____ useful explanation that everyone understood the rule.",
+          "choices": [
+            "too",
+            "such a",
+            "so"
+          ],
+          "answer": 1,
+          "why": "Such a + adjective + singular countable noun is the correct structure."
+        }
+      ],
+      "reading": {
+        "title": "Learning beyond the screen",
+        "level": "B1–B2",
+        "text": "Public spaces are often judged by how they look, although their real value depends on how people use them every day. It is important to distinguish between an assumption and evidence. An assumption may be a useful starting point, but it should not replace observation. For this reason, teams should examine the context before choosing a solution. A method that works for one audience may create difficulties for another. This suggests that progress comes not from collecting more material, but from using what we learn in a meaningful way.",
         "questions": [
           {
             "q": "What is the main idea of the passage?",
