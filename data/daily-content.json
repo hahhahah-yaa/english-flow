@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T04:47:05.025Z",
+  "updatedAt": "2026-12-21T05:03:33.332Z",
   "packs": [
     {
       "date": "2026-11-25",
@@ -8122,6 +8122,320 @@
         "title": "Small changes, lasting effects",
         "level": "B1–B2",
         "text": "Creative constraints can feel restrictive at first. Yet a clear limit may help a team focus on the choices that matter most. A practical solution does not have to be the most complicated one. It needs to solve the right problem and remain understandable to the people who use it. Small tests can reveal problems that are difficult to notice from inside the project. They also give people a chance to explain what they actually need. The strongest approach is therefore flexible: it keeps a clear purpose while remaining open to new evidence.",
+        "questions": [
+          {
+            "q": "What is the main idea of the passage?",
+            "choices": [
+              "A thoughtful process matters more than a single quick idea.",
+              "The most complex solution is always the best.",
+              "Research should happen only after a project is finished."
+            ],
+            "answer": 0,
+            "why": "The passage focuses on context, evidence, testing and thoughtful decisions."
+          },
+          {
+            "q": "Why are small tests useful?",
+            "choices": [
+              "They remove the need for research.",
+              "They can reveal problems and real user needs.",
+              "They guarantee that the first idea will succeed."
+            ],
+            "answer": 1,
+            "why": "The text explains that testing reveals issues that may be hard to notice otherwise."
+          },
+          {
+            "q": "What does the writer suggest about assumptions?",
+            "choices": [
+              "They should replace observation.",
+              "They are always incorrect.",
+              "They can be a starting point, but should be checked against evidence."
+            ],
+            "answer": 2,
+            "why": "The passage explicitly distinguishes assumptions from evidence."
+          },
+          {
+            "q": "Which statement best matches the conclusion?",
+            "choices": [
+              "Progress depends on using information meaningfully.",
+              "Progress means collecting as much material as possible.",
+              "Appearance is the only measure of quality."
+            ],
+            "answer": 0,
+            "why": "The final sentence emphasises meaningful application rather than collecting."
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "vocabulary": [
+        {
+          "id": "v0",
+          "word": "to coordinate",
+          "meaning": "to organise people or activities so they work well together",
+          "sentence": "She coordinates the design team and the photographers.",
+          "collocation": "coordinate a team / project / activity",
+          "choices": [
+            "to engage",
+            "to display",
+            "to coordinate",
+            "to accommodate"
+          ],
+          "answer": 2,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v1",
+          "word": "to dominate",
+          "meaning": "to be the most important or noticeable feature",
+          "sentence": "A large headline dominates the poster.",
+          "collocation": "dominate a market / discussion / layout",
+          "choices": [
+            "to dominate",
+            "to conduct",
+            "to consent",
+            "to exceed"
+          ],
+          "answer": 0,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v2",
+          "word": "to influence",
+          "meaning": "to affect the way someone thinks, behaves or makes a decision",
+          "sentence": "Colour can influence how people perceive a brand.",
+          "collocation": "influence a decision / behaviour / opinion",
+          "choices": [
+            "to decline",
+            "to influence",
+            "to implement",
+            "to eliminate"
+          ],
+          "answer": 1,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v3",
+          "word": "to accommodate",
+          "meaning": "to provide enough space or make changes so that someone or something can fit",
+          "sentence": "The new layout accommodates both long articles and short interviews.",
+          "collocation": "accommodate a need / request / change",
+          "choices": [
+            "to engage",
+            "to coordinate",
+            "to dominate",
+            "to accommodate"
+          ],
+          "answer": 3,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v4",
+          "word": "to consume",
+          "meaning": "to use, eat or drink something; to take in information or media",
+          "sentence": "People consume digital content throughout the day.",
+          "collocation": "consume energy / content / resources",
+          "choices": [
+            "to dominate",
+            "to consume",
+            "crucial",
+            "to represent"
+          ],
+          "answer": 1,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v5",
+          "word": "to display",
+          "meaning": "to show information or an object so that people can see it",
+          "sentence": "The website displays the most relevant projects first.",
+          "collocation": "display information / work / an image",
+          "choices": [
+            "to demonstrate",
+            "to detect",
+            "to recover",
+            "to display"
+          ],
+          "answer": 3,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v6",
+          "word": "to exclude",
+          "meaning": "to leave someone or something out",
+          "sentence": "A good design process should not exclude people with different needs.",
+          "collocation": "exclude someone from / exclude an option",
+          "choices": [
+            "to regulate",
+            "to exclude",
+            "compelling",
+            "to proceed"
+          ],
+          "answer": 1,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v7",
+          "word": "to regulate",
+          "meaning": "to control an activity or process through rules",
+          "sentence": "Some countries regulate how companies collect personal data.",
+          "collocation": "regulate an industry / process / activity",
+          "choices": [
+            "to engage",
+            "to regulate",
+            "to exclude",
+            "to exceed"
+          ],
+          "answer": 1,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v8",
+          "word": "to conduct",
+          "meaning": "to organise and carry out an activity, study or test",
+          "sentence": "The researchers conducted interviews with twelve participants.",
+          "collocation": "conduct research / an interview / a survey",
+          "choices": [
+            "to conduct",
+            "to monitor",
+            "to eliminate",
+            "to enable"
+          ],
+          "answer": 0,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        },
+        {
+          "id": "v9",
+          "word": "to demonstrate",
+          "meaning": "to show clearly how something works or that something is true",
+          "sentence": "The prototype demonstrates how the new interface works.",
+          "collocation": "demonstrate a skill / process / result",
+          "choices": [
+            "to exceed",
+            "to conduct",
+            "to prioritise",
+            "to demonstrate"
+          ],
+          "answer": 3,
+          "why": "The definition and sentence point to this expression. Notice the collocation as well."
+        }
+      ],
+      "grammar": [
+        {
+          "id": "g0",
+          "q": "It was _____ useful explanation that everyone understood the rule.",
+          "choices": [
+            "such a",
+            "so",
+            "too"
+          ],
+          "answer": 0,
+          "why": "Such a + adjective + singular countable noun is the correct structure."
+        },
+        {
+          "id": "g1",
+          "q": "The final design _____ by the client tomorrow.",
+          "choices": [
+            "will have approving",
+            "will be approved",
+            "will approve"
+          ],
+          "answer": 1,
+          "why": "The future passive is will be + past participle."
+        },
+        {
+          "id": "g2",
+          "q": "The team has worked on this project _____ March.",
+          "choices": [
+            "since",
+            "during",
+            "for"
+          ],
+          "answer": 0,
+          "why": "Use since with the starting point of a period."
+        },
+        {
+          "id": "g3",
+          "q": "She asked me where I _____ the reference image.",
+          "choices": [
+            "did I find",
+            "have I found",
+            "had found"
+          ],
+          "answer": 2,
+          "why": "Reported questions use statement word order; the past perfect can show an earlier action."
+        },
+        {
+          "id": "g4",
+          "q": "You _____ have printed all those copies; the meeting was cancelled.",
+          "choices": [
+            "mustn't",
+            "needn't",
+            "couldn't"
+          ],
+          "answer": 1,
+          "why": "Needn't have + past participle means the action happened but was unnecessary."
+        },
+        {
+          "id": "g5",
+          "q": "I am not used to _____ in front of a large audience.",
+          "choices": [
+            "speaking",
+            "speak",
+            "spoke"
+          ],
+          "answer": 0,
+          "why": "Be used to is followed by a noun or gerund because to is a preposition here."
+        },
+        {
+          "id": "g6",
+          "q": "The lights are off and the door is locked. They _____ left already.",
+          "choices": [
+            "should",
+            "must have",
+            "would"
+          ],
+          "answer": 1,
+          "why": "Must have + past participle expresses a strong deduction about the past."
+        },
+        {
+          "id": "g7",
+          "q": "By the time the meeting started, Maya _____ the report.",
+          "choices": [
+            "has finished",
+            "had finished",
+            "was finish"
+          ],
+          "answer": 1,
+          "why": "Use the past perfect for an action completed before another past event."
+        },
+        {
+          "id": "g8",
+          "q": "The tutor recommended _____ the paragraph aloud.",
+          "choices": [
+            "to read",
+            "read",
+            "reading"
+          ],
+          "answer": 2,
+          "why": "Recommend is commonly followed by a gerund when no object is used."
+        },
+        {
+          "id": "g9",
+          "q": "The new website _____ at the moment.",
+          "choices": [
+            "is testing",
+            "has tested",
+            "is being tested"
+          ],
+          "answer": 2,
+          "why": "Present continuous passive: am/is/are being + past participle."
+        }
+      ],
+      "reading": {
+        "title": "Making feedback useful",
+        "level": "B1–B2",
+        "text": "Feedback can improve a piece of work, but only when comments are specific enough to guide the next decision. For this reason, teams should examine the context before choosing a solution. A method that works for one audience may create difficulties for another. The process takes time, and the first result is not always successful. However, careful revision often produces a clearer and more useful outcome. This suggests that progress comes not from collecting more material, but from using what we learn in a meaningful way.",
         "questions": [
           {
             "q": "What is the main idea of the passage?",
